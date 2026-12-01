@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Starlight Salvage — an arcade game</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #05081a;
+    color: #cfe6ff;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px;
+    box-sizing: border-box;
+  }
+  canvas {
+    width: min(960px, 96vw);
+    height: auto;
+    border: 2px solid #1e3a5f;
+    border-radius: 12px;
+    background: #070b24;
+    display: block;
+  }
+  p {
+    margin: 0;
+    font-size: 14px;
+    text-align: center;
+    max-width: 960px;
+    line-height: 1.5;
+  }
+  p b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<main>
+  <canvas id="game" width="960" height="600"></canvas>
+  <p><b>Starlight Salvage</b> — catch the falling starlight, dodge or blast the void mines.
+  Move with ← → or the mouse, fire with Space or a click. R restarts instantly.
+  A missed starlight resets your combo; a mine costs one life.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
